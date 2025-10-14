@@ -21,3 +21,10 @@ background-color: #0081cf;
     background-attachment: fixed;
     padding: 25%;
 }
+.btn.btn-primary{
+  background-color: #7d44a0;
+  border: #7d44a0;
+  color: black;
+}
+
+
